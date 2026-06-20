@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskFlow SaaS - Manage your tasks faster, collaborate with teams, and boost productivity from one secure platform.">
+  <title>TaskFlow | Modern Task Management SaaS</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="TaskFlow Home">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)" />
+          <path d="M10 16L14 20L22 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#2563eb" />
+              <stop offset="1" stop-color="#06b6d4" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">TaskFlow</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#blogs" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="themeToggleBtn" class="btn-theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">
+          <!-- Moon Icon -->
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-nav-cta">Free Trial</a>
+
+        <!-- Hamburger Toggle Button -->
+        <button id="hamburgerBtn" class="hamburger" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="section hero-section" id="home">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content scroll-reveal">
+          <h1 class="hero-title">Manage Your Tasks Faster with <span class="text-gradient">TaskFlow</span></h1>
+          <p class="hero-subtitle">Organize projects, collaborate with teams, and boost productivity from one unified workspace. Work smarter, deliver faster.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+          </div>
+          <div class="hero-socials">
+            <span class="social-label">Trusted by over 10,000+ teams worldwide</span>
+          </div>
+        </div>
+
+        <!-- Premium Live CSS Dashboard Graphic -->
+        <div class="hero-visual scroll-reveal">
+          <div class="dashboard-mockup">
+            <div class="db-header">
+              <div class="db-dots">
+                <span class="db-dot dot-red"></span>
+                <span class="db-dot dot-yellow"></span>
+                <span class="db-dot dot-green"></span>
+              </div>
+              <div class="db-search" aria-hidden="true">search tasks...</div>
+            </div>
+            
+            <div class="db-layout">
+              <div class="db-sidebar" aria-hidden="true">
+                <div class="sidebar-item active"></div>
+                <div class="sidebar-item"></div>
+                <div class="sidebar-item"></div>
+                <div class="sidebar-item"></div>
+              </div>
+              
+              <div class="db-body">
+                <div class="db-row">
+                  <div class="db-card db-stats-card">
+                    <div class="db-card-title">Completed Progress</div>
+                    <div class="db-stats">
+                      <span class="stat-number">84%</span>
+                      <span class="stat-trend green">+12% this week</span>
+                    </div>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 84%;"></div>
+                    </div>
+                  </div>
+                  <div class="db-card db-active-team">
+                    <div class="db-card-title">Project Team</div>
+                    <div class="team-avatars">
+                      <div class="avatar av-1">JS</div>
+                      <div class="avatar av-2">AM</div>
+                      <div class="avatar av-3">KV</div>
+                      <div class="avatar-plus">+4</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="db-card db-tasks-card">
+                  <div class="db-card-title">Upcoming Tasks</div>
+                  <div class="db-task-list">
+                    <div class="db-task-item done">
+                      <div class="task-check">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M2.5 6L5 8.5L9.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </div>
+                      <span class="task-name">Redesign marketing assets</span>
+                      <span class="task-badge badge-high">High</span>
+                    </div>
+                    <div class="db-task-item done">
+                      <div class="task-check">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M2.5 6L5 8.5L9.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </div>
+                      <span class="task-name">Set up database replication</span>
+                      <span class="task-badge badge-medium">Medium</span>
+                    </div>
+                    <div class="db-task-item active-task">
+                      <div class="task-check"></div>
+                      <span class="task-name">Integrate jsonplaceholder blog api</span>
+                      <span class="task-badge badge-low">Low</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">Designed to Keep You Flowing</h2>
+          <p class="section-subtitle">Everything you need to manage workloads, track execution timelines, and deliver stellar results together with your colleagues.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Task Management</h3>
+            <p class="feature-description">Organize, schedule, and delegate items. Drag, drop, and complete tasks seamlessly with our interactive lists.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Team Collaboration</h3>
+            <p class="feature-description">Work together in shared workspaces, assign subtasks, write updates, and mention collaborators in seconds.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-time Updates</h3>
+            <p class="feature-description">Receive immediate notifications on modifications. Synchronize details instantly across browser tabs.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Analytics Dashboard</h3>
+            <p class="feature-description">Review velocity metrics, weekly task completion statistics, bottlenecks, and forecast capacity limits.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21.2 15c.9-1.1 1.5-2.5 1.5-4a8 8 0 1 0-14.8 4M2 11h20M12 2v20"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Cloud Storage</h3>
+            <p class="feature-description">Keep document mockups, screenshots, specification documents, and logs securely linked under task threads.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-container">
+              <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Secure Access</h3>
+            <p class="feature-description">Strict data isolation policies, single-sign-on verification, 2FA profiles, and industry standard encryption keys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+      <div class="pricing-bg-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">Flexible Pricing Plans</h2>
+          <p class="section-subtitle">Choose the perfect plan suited for your team size. Try any tier free for 14 days, no credit card required.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 1: Starter -->
+          <div class="pricing-card scroll-reveal">
+            <div class="pricing-header">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-desc">For individuals getting started</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="price-val">9</span><span class="period">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Basic Features
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                5 Projects
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Email Support
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Choose Plan</a>
+          </div>
+
+          <!-- Plan 2: Professional (Recommended) -->
+          <div class="pricing-card plan-recommended scroll-reveal">
+            <div class="popular-badge" id="popularBadge">Most Popular</div>
+            <div class="pricing-header">
+              <h3 class="plan-name">Professional</h3>
+              <p class="plan-desc">For scaling teams needing speed</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="price-val">29</span><span class="period">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Advanced Features
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Unlimited Projects
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Priority Support
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Choose Plan</a>
+          </div>
+
+          <!-- Plan 3: Enterprise -->
+          <div class="pricing-card scroll-reveal">
+            <div class="pricing-header">
+              <h3 class="plan-name">Enterprise</h3>
+              <p class="plan-desc">For corporate security & scale</p>
+              <div class="plan-price">
+                <span class="currency">$</span><span class="price-val">99</span><span class="period">/mo</span>
+              </div>
+            </div>
+            <div class="pricing-divider"></div>
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Custom Solutions
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Dedicated Support
+              </li>
+              <li>
+                <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Unlimited Storage
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Blogs Section (Bonus API Integration) -->
+    <section class="section blogs-section" id="blogs">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">Latest From Our Blog</h2>
+          <p class="section-subtitle">Stay updated with the latest trends in product management, team collaboration, and remote work strategies.</p>
+        </div>
+
+        <!-- Dynamic Blog Container -->
+        <div class="blog-wrapper">
+          <!-- Spinner Loader -->
+          <div id="blogLoader" class="loader-container" aria-label="Loading blog posts" aria-live="polite">
+            <div class="spinner"></div>
+            <p class="loader-text">Fetching latest articles...</p>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div id="blogError" class="blog-error-banner hidden" role="alert" aria-live="assertive">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <div class="error-msg-box">
+              <span class="error-title">Failed to load articles</span>
+              <span class="error-detail">There was a problem fetching the articles from the API. Please try reloading or check your connection.</span>
+            </div>
+            <button id="btnRetryFetch" class="btn btn-small-light">Retry</button>
+          </div>
+
+          <!-- Grid Container populated by JS -->
+          <div id="blogGrid" class="blogs-grid hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card-box scroll-reveal">
+          <div class="contact-info">
+            <h2 class="contact-title">Start Boosting Your Productivity Today</h2>
+            <p class="contact-desc">Have questions about TaskFlow, custom integrations, or custom enterprise requirements? Fill out the form, and our sales team will reach out within 2 hours.</p>
+            
+            <div class="info-list" aria-label="Contact Methods">
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span class="info-text">support@taskflow.io</span>
+              </div>
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="info-text">+1 (888) 555-TASK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contactName" class="form-label">Full Name</label>
+                <input type="text" id="contactName" name="name" class="form-input" placeholder="John Doe" required aria-required="true">
+                <span id="nameError" class="error-message" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email Address</label>
+                <input type="email" id="contactEmail" name="email" class="form-input" placeholder="john@example.com" required aria-required="true">
+                <span id="emailError" class="error-message" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea id="contactMessage" name="message" class="form-input form-textarea" placeholder="How can we help your team?" required aria-required="true"></textarea>
+                <span id="messageError" class="error-message" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" id="btnSubmitForm" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+
+            <!-- Success Overlay Toast or State Card -->
+            <div id="formSuccessState" class="form-success-card hidden" role="region" aria-live="polite">
+              <div class="success-icon-badge">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <h3 class="success-title">Message Sent Successfully!</h3>
+              <p class="success-desc">Thank you, <span id="successNameLabel"></span>! Our team has received your message and will email you at <span id="successEmailLabel"></span> shortly.</p>
+              <button id="btnResetForm" class="btn btn-secondary btn-small">Send Another Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo" aria-label="TaskFlow Home">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="url(#footer-logo-grad)" />
+            <path d="M10 16L14 20L22 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="footer-logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563eb" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">TaskFlow</span>
+        </a>
+        <p class="footer-tagline">Streamline workflow execution, eliminate coordination delays, and empower collaborative teams globally.</p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-links-col">
+          <h4 class="links-title">Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#home">Integrations</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="links-title">Resources</h4>
+          <ul>
+            <li><a href="#blogs">Blog</a></li>
+            <li><a href="#home">Guides</a></li>
+            <li><a href="#home">Help Center</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="links-title">Company</h4>
+          <ul>
+            <li><a href="#home">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#home">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p class="copyright">&copy; 2026 TaskFlow Inc. All rights reserved.</p>
+        <a href="#home" class="btn-top-scroll" aria-label="Scroll back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Loaders -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>
